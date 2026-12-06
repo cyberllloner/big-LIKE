@@ -35,6 +35,7 @@ COLOR = sys.stdout.isatty() and "NO_COLOR" not in os.environ
 
 
 class Quit(Exception):
+         """Raised in the TUI presses Ctrl+C / Ctrl+D."""
 
 
 def paint(text, *codes):
