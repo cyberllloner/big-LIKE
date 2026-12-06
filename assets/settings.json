@@ -1,0 +1,7 @@
+{
+  "art_width": 60,
+  "art_height": 14,
+  "frame_delay": 0.12,
+  "likes_before_offer": 25,
+  "delete_duration": 14
+}

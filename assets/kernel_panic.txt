@@ -1,0 +1,15 @@
+[   42.133742] Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(0,0)
+[   42.133901] CPU: 0 PID: 1 Comm: swapper/0 Not tainted 6.1.0-18-amd64 #1 Debian 6.1.76-1
+[   42.134015] Hardware name: Big Like Virtual Platform, BIOS 1.0 04/01/2014
+[   42.134120] Call Trace:
+[   42.134188]  <TASK>
+[   42.134240]  dump_stack_lvl+0x44/0x5c
+[   42.134311]  panic+0x118/0x2a8
+[   42.134377]  mount_block_root+0x1b9/0x1f4
+[   42.134452]  prepare_namespace+0x13e/0x16d
+[   42.134530]  kernel_init_freeable+0x23a/0x265
+[   42.134611]  kernel_init+0x16/0x130
+[   42.134680]  ret_from_fork+0x22/0x30
+[   42.134751]  </TASK>
+[   42.134820] Kernel Offset: 0x2f800000 from 0xffffffff81000000
+[   42.134902] ---[ end Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(0,0) ]---

@@ -1,0 +1,117 @@
+{
+  "about": [
+    "[About text - line 1]",
+    "[About text - line 2]",
+    "[About text - line 3]",
+    "[About text - line 4]",
+    "[About text - line 5]"
+  ],
+  "question": "Do you know this great person?",
+  "opt_know": "I know this person",
+  "opt_dont_know": "No, I don't know this person",
+  "hint": "Left/Right or 1/2: choose - Enter: confirm - L: language - q: quit",
+  "konami_text": [
+    "KONAMI CODE ACCEPTED",
+    "+30 lives. Unlimited respect."
+  ],
+  "like_title": "Big like",
+  "like_counter": "Likes: {n}",
+  "offer_text": [
+    "[Offer text - line 1]",
+    "[Offer text - line 2]",
+    "[Offer text - line 3]"
+  ],
+  "offer_options": [
+    "Accept",
+    "Accept (there is no other option)"
+  ],
+  "sudo_prompt": "[sudo] password for root:",
+  "weak_password": [
+    "[Text after sudo password - weak password]"
+  ],
+  "retry_footer": "[ Press Enter to try again ]",
+  "gotcha_text": [
+    "[Text after sudo password - you got fooled]"
+  ],
+  "exit_footer": "[ Press Enter to exit ]",
+  "ctrl_c_msgs": [
+    "Ctrl+C is busy.",
+    "Ctrl+C doesn't work.",
+    "Ctrl+C went out for lunch.",
+    "Ctrl+C is in a meeting. Please leave a message.",
+    "Ctrl+C is not responding. Have you tried pressing Ctrl+C?",
+    "Ctrl+C called in sick.",
+    "Ctrl+C is on vacation. Return date: never.",
+    "Ctrl+C is ignoring you. Please stop.",
+    "Ctrl+C is thinking about resigning..."
+  ],
+  "ctrl_c_resigned": "Ctrl+C has resigned.",
+  "ctrl_c_certificate": [
+    "[Certificate text - award for your patience]"
+  ],
+  "ctrl_c_after_resign": "Ctrl+C no longer works here. Leave a message after the beep.",
+  "ctrl_z_msgs": [
+    "Ctrl+Z can't suspend anything today.",
+    "Ctrl+Z is stuck: it suspended itself.",
+    "Ctrl+Z: the job is already suspended. So, in fact, is Ctrl+Z."
+  ],
+  "ctrl_d_msgs": [
+    "Ctrl+D: end of file? No, there are still plenty of files left to delete.",
+    "Ctrl+D is out of order.",
+    "There is no EOF here. Everything is still being deleted."
+  ],
+  "ctrl_backslash_msgs": [
+    "Ctrl+\\ tried to quit... and was refused.",
+    "SIGQUIT? Never heard of her.",
+    "Ctrl+\\ has been blocked."
+  ],
+  "rm_done": "All main directories in root were removed. The system is completely clean.",
+  "now_install": [
+    "Now it's time to come and install this other operating system."
+  ],
+  "ok_button": "[ OK ]",
+  "ok_hint": "Press Enter to confirm",
+  "need_tty": "This program needs an interactive terminal.",
+  "terminal_too_small": "Terminal too small: at least {cols}x{rows} is required (now {w}x{h}). Enlarge it and run again.",
+  "invalid_flag": "Invalid flag: {flag}\nOnly these flags are allowed: {allowed}",
+  "usage": "Usage: python main.py [flags]",
+  "flags": {
+    "-h, --help": "Show this help",
+    "-v, --version": "Show the version",
+    "-a, --author": "Show info about the author",
+    "-l, --lang <fa|en>": "Force the language (fa or en)",
+    "-s, --secret": "Show which secrets (Easter eggs) you have discovered, plus hints"
+  },
+  "help_text": [
+    "[Help text - line 1]",
+    "[Help text - line 2]"
+  ],
+  "author_text": [
+    "[Author text - name, contact, etc.]"
+  ],
+  "version_text": "Big Like v{version}",
+  "_flag_secret": "Show which secrets (Easter eggs) you have discovered, plus hints",
+  "ctrl_c_epic": [
+    "*********************************************************",
+    "  LEGENDARY ACHIEVEMENT UNLOCKED:  17 x Ctrl+C",
+    "*********************************************************",
+    "You pressed Ctrl+C seventeen times.",
+    "Ctrl+C has filed a restraining order against you.",
+    "The kernel is impressed. The kernel is also a little scared.",
+    "Somewhere, a sysadmin felt a disturbance in the Force.",
+    "Your patience will be remembered. Your root filesystem will not.",
+    "*********************************************************"
+  ],
+  "secret_title": "Secrets (Easter eggs)",
+  "secret_progress": "Discovered: {found} of {total}",
+  "secret_names": {
+    "konami": "The Konami code",
+    "ctrlc": "Seventeen Ctrl+C presses"
+  },
+  "secret_hint_label": "Hint:",
+  "secret_hints": {
+    "konami": "Your arrow keys remember a famous cheat code from the 8-bit era. Try it on the very first screen, and finish with two letters.",
+    "ctrlc": "Ctrl+C is stubborn, but even the stubbornest key gives up if you keep pestering it. Try it while the files are disappearing, and go far beyond 10."
+  },
+  "secret_all": "You found every secret. You are a legend."
+}

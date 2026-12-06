@@ -1,0 +1,5 @@
+# Terminals that display Persian correctly. One name per line (case-insensitive).
+# The program checks these against TERM, TERM_PROGRAM and the names of the
+# parent processes. If one matches, the UI is Persian; otherwise English.
+# Force it manually with:  --lang fa   or   --lang en
+ekonsole
